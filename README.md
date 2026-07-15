@@ -63,5 +63,4 @@ http://127.0.0.1:5000
 
 **Prasanna Gummalla**
 
-GitHub: https://github.com/Prasanna-oss-ai[output.pdf](https://github.com/user-attachments/files/30042919/output.pdf)
 
